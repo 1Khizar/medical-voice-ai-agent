@@ -1,0 +1,50 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+.venv
+
+# Logs and databases
+*.log
+agent_logs.txt
+all_agents.txt
+gemini_files.txt
+uv_error.txt
+lint_output.txt
+*.db
+*.sqlite3
+
+# Environment variables
+.env
+.env.*
+
+# Node.js
+node_modules/
+# package-lock.json (Keep for reproducible builds)
+# uv.lock (Keep for reproducible builds)
+
+# OS-specific
+.DS_Store
+Thumbs.db
+
+# Media (if large/temporary)
+# *.mp4
+# *.png

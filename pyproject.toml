@@ -1,0 +1,21 @@
+[project]
+name = "voice-agent"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "fastapi>=0.135.1",
+    "langchain>=1.2.13",
+    "langchain-groq>=1.1.2",
+    "langchain-openai>=1.1.12",
+    "langgraph>=1.1.3",
+    "livekit>=1.1.3",
+    "livekit-plugins-google>=0.12.50",
+    "livekit-plugins-deepgram>=0.2.1",
+    "pydub>=0.25.1",
+    "python-dotenv>=1.2.2",
+    "requests>=2.32.5",
+    "sqlalchemy>=2.0.48",
+    "uvicorn>=0.42.0",
+]
